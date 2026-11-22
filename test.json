@@ -1,0 +1,30 @@
+{
+    "headmates":[
+        {
+            "name":"Abby",
+            "pronouns": "He/Any",
+            "role": "Demon",
+            "firstNoted": "October 14, 2026",
+            "gender": "Demon",
+            "age":"Ageless",
+            "quote": "This vessel requires Fruit Loops!",
+            "species": "Demon",
+            "origin":"Haunted Hotel",
+            "misc":"`I like Tina, she's pretty cool, like Esther.`",
+            "links":"``"
+        },
+        {
+            "name":"Tripple a",
+            "pronouns": "He/Any",
+            "role": "Demon",
+            "firstNoted": "October 14, 2026",
+            "gender": "Demon",
+            "age":"Ageless",
+            "quote": "This vessel requires Fruit Loops!",
+            "species": "Demon",
+            "origin":"Haunted Hotel",
+            "misc":"`I like Tina, she's pretty cool, like Esther.`",
+            "links":"``"
+        }
+    ]
+}

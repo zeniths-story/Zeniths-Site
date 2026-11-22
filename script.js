@@ -3,6 +3,7 @@ var headmates = document.getElementById("headmates");
 var projects = document.getElementById("projects");
 var blog = document.getElementById("blog");
 var contact = document.getElementById("contact");
+var test = document.getElementById("test")
 
 var currTab = about;
 
@@ -32,6 +33,7 @@ getOpen(about);
 getOpen(headmates);
 getOpen(projects);
 getOpen(blog);
+getOpen(test);
 //getOpen(contact);
 
 var adj = [ "An adventureous", "A chaotic", "An artistic"]
@@ -935,7 +937,7 @@ function sethmCont(index){
     var origin = document.getElementById("origin");
     var misc = document.getElementById("misc");
     var links = document.getElementById("links");
-    var pict = document.getElementById("pictures")
+    var pict = document.getElementById("pictures");
 
     name.innerHTML = headmates[index].name;
     pronouns.innerHTML = headmates[index].pronouns;
@@ -972,6 +974,49 @@ function hmSpotlight(index){
 }
 hmSpotlight(Math.floor(Math.random() * headmates.length));
 
+async function jsonTest(){
+    const fest = await fetch("test.json");
+    const testVal = await fest.json();
+    
+    var name = document.getElementById("tname");
+    var pronouns = document.getElementById("tpronouns");
+    var role = document.getElementById("trole");
+    var firstNoted = document.getElementById("tfirstNoted");
+    var gender = document.getElementById("tgender");
+    var age = document.getElementById("tage");
+    var quote = document.getElementById("tquote");
+    var species = document.getElementById("tspecies");
+    var origin = document.getElementById("torigin");
+    var misc = document.getElementById("tmisc");
+    var links = document.getElementById("tlinks");
+
+    name.innerHTML = testVal.headmates[0].name;
+    pronouns.innerHTML = testVal.headmates[0].pronouns;
+    role.innerHTML = testVal.headmates[0].role;
+    firstNoted.innerHTML = testVal.headmates[0].firstNoted;
+    gender.innerHTML = testVal.headmates[0].gender;
+    age.innerHTML = testVal.headmates[0].age;
+    quote.innerHTML = testVal.headmates[0].quote;
+    species.innerHTML = testVal.headmates[0].species;
+    origin.innerHTML = testVal.headmates[0].origin;
+    misc.innerHTML = testVal.headmates[0].misc;
+    links.innerHTML = testVal.headmates[0].links;
+}
+
+jsonTest();
+
+ async function jsontest2(){
+    
+    const fest = await fetch("test.json");
+    const testVal = await fest.json();
+
+    var testname = document.getElementById("tname");
+    JSON.stringify(testname);
+
+    testVal.headmates[0].name = testname;
+
+}
+jsontest2();
 
 
 
@@ -1094,10 +1139,10 @@ var projects = [
         num: 8,
     },
     {
-        projname:"Evyn Doodle",
+        projname:"Wolfe Doodle",
         projpic:`<img src="Tommy's Doodles/evyn-td.jpeg">`,
         otherpics: [],
-        desc: "A doodle of Evyn by Tommy",
+        desc: "A doodle of wolfe by Tommy",
         projtags:"2026, art, doodles, td",
         num: 9,
     },
