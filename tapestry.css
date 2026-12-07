@@ -51,7 +51,7 @@ body{
     text-decoration: none;
 }
 
-.tab a{
+.tab a:link {
     text-decoration: none;
 }
 

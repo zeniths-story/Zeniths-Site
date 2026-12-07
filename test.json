@@ -1,30 +1,69 @@
 {
     "headmates":[
         {
-            "name":"Abby",
-            "pronouns": "He/Any",
-            "role": "Demon",
-            "firstNoted": "October 14, 2026",
-            "gender": "Demon",
-            "age":"Ageless",
-            "quote": "This vessel requires Fruit Loops!",
-            "species": "Demon",
-            "origin":"Haunted Hotel",
-            "misc":"`I like Tina, she's pretty cool, like Esther.`",
-            "links":"``"
+            "nname": "example",
+            "name": "name",
+            "pronouns": "pronouns",
+            "role": "Role (possibly joke role)",
+            "firstNoted": "`[Date], approx when they showed up/we noticed in headspace.<br /> !!Evi Doesn't have one because they hosted for so long we arn't sure the exact date star showed up!!`",
+            "gender": "Gender",
+            "age": "In-sys Age",
+            "quote": "May or may not have a quote/song lyrics here",
+            "species": "In-Sys Species",
+            "origin": "`Origins:<br /> >Willowgenic: Created on purpose<br /> >Brainmade: not based off pre-existing media<br /> >Introject: based off pre-existing media or people.<br /> <span class=\"yellow\">!!Introjects have no control over their source. Introjects will have varying degrees of source attachment. Don't immeditely assume an introject wants to be treated or acts like their source!!</span><br /> >>Fictive: based off a fictional character/person<br /> >>>OCtive: based off an OC (Original Character)<br /> >>>Songtive: based off one or more songs<br /> >>Factive: based off a real-life person or thing<br />>>Faitive: mix of fictive & factive traits`",
+            "misc": "`Miscellaneous info such as important relations or anything they want to say`",
+            "links": "`Links to playlists/Voice Claims/Any link they want to put here<br /> Picrew credits:<br /> <a href=\"https://picrew.me/en/image_maker/2795963\" target=\"blank\">>Ari-1</a><br /> <a href=\"https://picrew.me/share?cd=XyauBKLFfK\" target=\"blank\"> >Ari-2, Asher, Charly, Danger-1, Evi, Opal, Reid, Rylen, Theo, Ves, Zenith-2</a><br /> <a href=\"https://picrew.me/share?cd=p2jKx7aTt8\" target=\"blank\">>Ash, Lumi, Tina-2</a><br /> <a href=\"https://picrew.me/share?cd=oxGaGfBTJb\" target=\"blank\">>Az, Danger-2, Rowan, Zane</a><br /> <a href=\"https://picrew.me/share?cd=mlczI0ex0G\" target=\"blank\">>Evyn, Kai, Quill, Zenith-1</a><br /> <a href=\"https://picrew.me/share?cd=qT2x5gDBRc\" target=\"blank\">>Fletcher</a><br /> <a href=\"https://picrew.me/share?cd=UjQo8cvPL6\" target=\"blank\">>Hart</a><br /> <a href=\"https://picrew.me/share?cd=nPKi5s6xWi\" target=\"blank\">>Luna-1</a><br /> <a href=\"https://picrew.me/share?cd=J6BxsGC9Mq\" target=\"blank\">>Luna-2</a><br /> <a href=\"https://picrew.me/en/image_maker/1904634\" target=\"blank\">>Luna-3</a><br /> <a href=\"https://picrew.me/share?cd=SHbTH7668e\" target=\"blank\">>Rocky</a><br /> <a href=\"https://picrew.me/share?cd=eXBRA6ANXt\" target=\"blank\">>Ryon, Silveny, Tina-1</a><br /> <a href=\"https://picrew.me/share?cd=vgI4HWPR1s\" target=\"blank\">>Texas</a><br />`",
+            "pictures:": "`<p>Pictures go here, captions underneath<br/> Still working on geting pics for several headmates</p> <img src=\"hmpics/zen-picrew.png\"> Zenith-1<img src=\"hmpics/zen-2.png\">Zenith-2 `",
+            "dormant": "false"
+
         },
         {
-            "name":"Tripple a",
+            "nname":"Abby",
+            "name":"Abaddon",
             "pronouns": "He/Any",
             "role": "Demon",
             "firstNoted": "October 14, 2026",
             "gender": "Demon",
-            "age":"Ageless",
+            "age": "Ageless",
             "quote": "This vessel requires Fruit Loops!",
             "species": "Demon",
-            "origin":"Haunted Hotel",
-            "misc":"`I like Tina, she's pretty cool, like Esther.`",
-            "links":"``"
-        }
+            "origin": "Haunted Hotel",
+            "misc": "`I like Tina, she's pretty cool, like Esther.`",
+            "links": "``",
+            "pictures": "`<img src=\"hmpics/Abby.jpg\">`",
+            "dormant": "false"
+        },
+        {
+            "nname": "Triple a",
+            "name": "Alex, Axel, Atlas",
+            "pronouns": "Any",
+            "role": "(new)",
+            "firstNoted": "November 21, 2026",
+            "gender": "Cassgender",
+            "age": "Ageless/~18",
+            "quote": "",
+            "species": "Human",
+            "origin": "Brainmade",
+            "misc": "``",
+            "links": "``",
+            "pictures": "`None rn...`",
+            "dormant": "true"
+        },
+        {
+            "nname": "Ari",
+            "name": "Ari",
+            "pronouns": "She/They",
+            "role": "Media Zesper",
+            "firstNoted": "July 12, 2026",
+            "gender": "Girl",
+            "age": "13",
+            "quote": "`Human beings have the remarkable ability to accept the abnormal and make it normal -Andy Weir, <em>Project Hail Mary</em>`",
+            "species": "Foxkin (Zesper)",
+            "origin": "OCtive - 1st draft of Zesper Chronicles",
+            "misc": "`I prefer being called the old term of \"foxkin\" because thats wat we first called it before switching to zesper. Also I don't have any of the nerfs the zespers have due to our new worldbuilding. ¬⩊¬ <br /><br /> Friends: Nova :D `",
+            "links": "``",
+            "pictures": "`<img src=\"hmpics/ari-1.png\"> Best picture <img src=\"hmpics/ari-2.png\"> Take away Human ears `",
+            "dormant": "false"
+        },
     ]
 }
