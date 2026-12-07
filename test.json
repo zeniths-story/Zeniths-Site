@@ -65,5 +65,40 @@
             "pictures": "`<img src=\"hmpics/ari-1.png\"> Best picture <img src=\"hmpics/ari-2.png\"> Take away Human ears `",
             "dormant": "false"
         },
+        {
+            "nname": "Asher",
+            "name": "Asher",
+            "pronouns": "They/Pup/Dream/He",
+            "role": "Astro Tech",
+            "firstNoted": "March 24, 2026",
+            "gender": "Agender",
+            "age": "13",
+            "quote": "`Human beings have the remarkable ability to accept the abnormal and make it normal -Andy Weir, <em>Project Hail Mary</em>`",
+            "species": "Foxkin (Zesper)",
+            "origin": "OCtive - 1st draft of Zesper Chronicles",
+            "misc": "`I prefer being called the old term of \"foxkin\" because thats wat we first called it before switching to zesper. Also I don't have any of the nerfs the zespers have due to our new worldbuilding. ¬⩊¬ <br /><br /> Friends: Nova :D `",
+            "links": "``",
+            "pictures": "`<img src=\"hmpics/ari-1.png\"> Best picture <img src=\"hmpics/ari-2.png\"> Take away Human ears `",
+            "dormant": "false"
+        },
+
+    ],
+
+    "template": [ {
+            "nname": "Nickname",
+            "name": "Full name",
+            "pronouns": "Pro/nouns",
+            "role": "Role",
+            "firstNoted": "Date",
+            "gender": "Gender",
+            "age": "Age",
+            "quote": "`Quote`",
+            "species": "Species",
+            "origin": "Origin",
+            "misc": "``",
+            "links": "``",
+            "pictures": "`<img src=\"hmpics/ari-1.png\"> Best picture <img src=\"hmpics/ari-2.png\"> Take away Human ears `",
+            "dormant": "false"
+        }
     ]
 }
