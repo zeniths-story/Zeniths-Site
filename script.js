@@ -383,7 +383,7 @@ var headmates = [
         misc:`Hi! You can call me either Fletch or Fletcher idc :p<br/>
         I like arrows n stuff :D<br/><br/>
         Friends: Tommy`,
-        links: `<a href="https://pin.it/6SZhmDDZr" target="blank"> My Pintrest Board! :p </a>"`,
+        links: `<a href="https://pin.it/6SZhmDDZr" target="blank"> My Pintrest Board! :p </a>`,
         pictures: `<img src="hmpics/fletch.png">`,
     },
     {
