@@ -808,24 +808,6 @@
             "pictures": "<img src=\"hmpics/name.png\">",
             "dormant": false
         }
-    ],
-
-    "projects": [
-        {
-            "projName":""
-        }
-
-
-    ],
-
-    "projTemplate":[
-        {
-            "projName":"",
-            "projPic": "",
-            "otherPics": [
-
-            ],
-            "desc": ""
-        }
     ]
+
 }

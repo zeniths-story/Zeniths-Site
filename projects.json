@@ -1,0 +1,211 @@
+{
+    "projects": [
+        {
+            "projName":"Our Website",
+            "thumbnail": "<img src=\"proj/zen-sitenew.png\">",
+            "otherPics": [
+                "<img src=\"proj/zen-sitenew.png\">",
+                "<img src=\"proj/zen-site2.png\">",
+                "<img src=\"proj/zen-site3.png\">",
+                "<img src=\"proj/zen-site4.png\">",
+                "<img src=\"proj/zen-site5.png\">"
+            ],
+            "desc": "Our homebase where we can put info on our plurality, past and current projects, and give an easy intro to others about us.",
+            "projTags":["current", "2026", "HC", "tech" ],
+            "id":"0000-Web"
+        },
+        {
+            "projName":"NovaOS",
+            "thumbnail": "<img src=\"proj/novaos.png\">",
+            "otherPics": [
+
+            ],
+            "desc": "A simple, small space-themed WebOS made for HackClub.",
+            "projTags":["current", "2026", "HC", "tech" ],
+            "id":"0001-OS"
+        },
+        {
+            "projName":"Archie Enjoying a Drink",
+            "thumbnail": "<img src=\"ArtFight/archie.png\">",
+            "otherPics": [
+
+            ],
+            "desc": "An ArtFight attack towards @Aim's Archie",
+            "projTags":["2026", "art", "af" ],
+            "id":"0002-Archie"
+        },
+        {
+            "projName":"FallingStarStruck",
+            "thumbnail": "<img src=\"ArtFight/fallingStarStruck.png\">",
+            "otherPics": [
+
+            ],
+            "desc": "An ArtFight attack towards @Tigertearz' Stardawg (currently hidden)",
+            "projTags":["2026", "art", "af"],
+            "id":"0003-FSS"
+        },
+        {
+            "projName":"Sleepy Boi",
+            "thumbnail": "<img src=\"ArtFight/SleepyBoi.png\">",
+            "otherPics": [
+
+            ],
+            "desc": "An ArtFight attack towards @hauntober's Ambrose",
+            "projTags":["2026", "art", "af"],
+            "id":"0004-Sleep"
+        },
+        {
+            "projName":"Vexia",
+            "thumbnail": "<img src=\"ArtFight/vexia.png\">",
+            "otherPics": [
+
+            ],
+            "desc": "An ArtFight attack towards @Crowsnest22's Vexia",
+            "projTags":["2026", "art", "af"],
+            "id":"0005-Vexia"
+        },
+        {
+            "projName":"Young Dominy",
+            "thumbnail": "<img src=\"ArtFight/youngDominy.png\">",
+            "otherPics": [
+
+            ],
+            "desc": "Our first ArtFight attack! Character is our bestie @Nameless_Vessel's Dominy Ström",
+            "projTags":["2026", "art", "af"],
+            "id":"0006-Dominy"
+        },
+        {
+            "projName":"Hades' Mask",
+            "thumbnail": "<img src=\"crafts/hades-maskFront.jpeg\">",
+            "otherPics": [ "<img src=\"crafts/hades-maskSide.jpeg\">" ],
+            "desc": "An animal mask <span class=\"spoiler\">(don't call them \"therian masks\" non-therians can wear them too >:[)</span> we made that looks somewhat like Hades.",
+            "projTags":[ "2026", "art", "crafts"],
+            "id":"0007-Mask"
+        },
+        {
+            "projName":"Evi Doodle",
+            "thumbnail": "<img src=\"Tommy's Doodles/evi-td.jpeg\">",
+            "otherPics": [
+
+            ],
+            "desc": "A doodle of Evi by Tommy",
+            "projTags":["2026", "art", "doodles", "td"],
+            "id":"0008-Evi"
+        },
+        {
+            "projName":"Wolfe Doodle",
+            "thumbnail": "<img src=\"Tommy's Doodles/evyn-td.jpeg\">",
+            "otherPics": [
+
+            ],
+            "desc": "A doodle of Wolfe by Tommy",
+            "projTags":["2026", "art", "doodles", "td"],
+            "id":"0009-Wolfe"
+        },
+        {
+            "projName":"Silveny & Az Doodle",
+            "thumbnail": "<img src=\"Tommy's Doodles/silAz-td.jpeg\">",
+            "otherPics": [
+
+            ],
+            "desc": "Az holding Silveny, drawn by Tommy",
+            "projTags":["2026", "art", "doodles", "td"],
+            "id":"0010-SilAz"
+        },
+        {
+            "projName":"Theo Doodle",
+            "thumbnail": "<img src=\"Tommy's Doodles/theo-td.jpeg\">",
+            "otherPics": [
+
+            ],
+            "desc": "A doodle of Theo by Tommy",
+            "projTags":["2026", "art", "doodles", "td"],
+            "id":"0011-Theo"
+        },
+        {
+            "projName":"Tommy Doodle",
+            "thumbnail": "<img src=\"Tommy's Doodles/tommy-td.jpeg\">",
+            "otherPics": [
+
+            ],
+            "desc": "Tommy laughing, by Tommy",
+            "projTags":["2026", "art", "doodles", "td"],
+            "id":"0012-Laugh"
+        },
+        {
+            "projName":"Tommy's 1st Doodle",
+            "thumbnail": "<img src=\"Tommy's Doodles/tommy2-td.jpeg\">",
+            "otherPics": [
+
+            ],
+            "desc": "Tommy starting to draw, finding his style.",
+            "projTags":["2026", "art", "doodles", "td"],
+            "id":"0013-01"
+        },
+        {
+            "projName":"Ves Doodle",
+            "thumbnail": "<img src=\"Tommy's Doodles/ves-td.jpeg\">",
+            "otherPics": [
+
+            ],
+            "desc": "Ves being night moody self, by Tommy",
+            "projTags":["2026", "art", "doodles", "td"],
+            "id":"0014-Ves"
+        },
+        {
+            "projName":"2nd Ves Doodle",
+            "thumbnail": "<img src=\"Tommy's Doodles/ves2-td.jpeg\">",
+            "otherPics": [
+
+            ],
+            "desc": "Wing practice, by Tommy",
+            "projTags":["2026", "art", "doodles", "td"],
+            "id":"0015-Wing"
+        },
+        {
+            "projName":"Cheerleaders",
+            "thumbnail": "<img src=\"doodles/luTina-fl.jpeg\">",
+            "otherPics": [
+
+            ],
+            "desc": "Lumi and Tina cheerleading. What for? Who knows. Drawn by Fletch",
+            "projTags":["2026", "art", "doodles"],
+            "id":"0016-Cheer"
+        },
+        {
+            "projName":"Lumi & Rowan",
+            "thumbnail": "<img src=\"digital art/rowanlumi.jpg\">",
+            "otherPics": [
+
+            ],
+            "desc": "They're basically father & child",
+            "projTags":["2026", "art"],
+            "id":"0017-LuRow"
+        },
+        {
+            "projName":"Evi & Kai",
+            "thumbnail": "<img src=\"digital art/evikai.jpg\">",
+            "otherPics": [
+
+            ],
+            "desc": "Drawn back when Evi still liked the Human-eque form",
+            "projTags":["2026", "art"],
+            "id":"0019-EvKai"
+        }
+
+
+    ],
+
+    "projTemplate":[
+        {
+            "projName":"",
+            "thumbnail": "",
+            "otherPics": [
+
+            ],
+            "desc": "",
+            "projTags":[],
+            "id":""
+        }
+    ]
+}

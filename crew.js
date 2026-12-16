@@ -1,44 +1,81 @@
-function addToList(index){
-    var list = document.getElementById("list");
-    var hminfo = headmates[index];
-    var newDiv = document.createElement("div");
-    newDiv.innerHTML= `<p>${hminfo.name}</p>`;
+async function loadSiteData(){
+    const load = await fetch("test.json");
+    var siteData = await load.json();
+    
+    var adj = siteData.adj;
+    var obsession = siteData.obsession
+    function getText(){
+        var ADJSpan = document.getElementById("adj");
+        ADJSpan.innerHTML = adj[Math.floor(Math.random() * adj.length)];
+        var obsessSpan = document.getElementById("obsession");
+        obsessSpan.innerHTML = obsession[Math.floor(Math.random() * obsession.length)]
+    }
+    getText();
 
-    newDiv.addEventListener("click", function(){
-        sethmCont(index);
-    });
-    list.appendChild(newDiv);
-};
+    var headmateList = siteData.headmates;
 
-for(let i=0; i<headmates.length; i++){
-    addToList(i);
+    function hmSpotlight(index){
+        var hmName = document.getElementById("hmName");
+        var hmPrn = document.getElementById("hmPrn");
+        var hmMisc = document.getElementById("hmMisc");
+        var hmPic = document.getElementById("hmPic");
+        var headmate = headmateList[index];
+   
+        hmPic.innerHTML = headmate.pictures;
+        hmName.innerHTML = headmate.nname;
+        hmPrn.innerHTML = headmate.pronouns;
+        hmMisc.innerHTML = headmate.misc;
+    }
+
+    hmSpotlight(Math.floor(Math.random() * headmateList.length));
+
+
+    function addToList(index){
+        var list = document.getElementById("list");
+        var hminfo = headmateList[index];
+        var newDiv = document.createElement("div");
+        newDiv.innerHTML= `<p>${hminfo.nname}</p>`;
+
+        newDiv.addEventListener("click", function(){
+            sethmCont(index);
+            console.log("addingtest");
+        });
+        list.appendChild(newDiv);
+    };
+
+    for(let i=0; i < headmateList.length; i++){
+        addToList(i);
+    }
+
+
+    function sethmCont(index){
+   
+        var name = document.getElementById("name");
+        var pronouns = document.getElementById("pronouns");
+        var role = document.getElementById("role");
+        var firstNoted = document.getElementById("firstNoted");
+        var gender = document.getElementById("gender");
+        var age = document.getElementById("age");
+        var quote = document.getElementById("quote");
+        var species = document.getElementById("species");
+        var origin = document.getElementById("origin");
+        var misc = document.getElementById("misc");
+        var links = document.getElementById("links");
+        var pict = document.getElementById("pictures");
+   
+        name.innerHTML = headmateList[index].name;
+        pronouns.innerHTML = headmateList[index].pronouns;
+        role.innerHTML = headmateList[index].role;
+        firstNoted.innerHTML = headmateList[index].firstNoted;
+        gender.innerHTML = headmateList[index].gender;
+        age.innerHTML = headmateList[index].age;
+        quote.innerHTML = headmateList[index].quote;
+        species.innerHTML = headmateList[index].species;
+        origin.innerHTML = headmateList[index].origin;
+        misc.innerHTML = headmateList[index].misc;
+        links.innerHTML = headmateList[index].links;
+        pict.innerHTML = headmateList[index].pictures;
+    };
+    sethmCont(0);
 }
-
-function sethmCont(index){
-    var name = document.getElementById("name");
-    var pronouns = document.getElementById("pronouns");
-    var role = document.getElementById("role");
-    var firstNoted = document.getElementById("firstNoted");
-    var gender = document.getElementById("gender");
-    var age = document.getElementById("age");
-    var quote = document.getElementById("quote");
-    var species = document.getElementById("species");
-    var origin = document.getElementById("origin");
-    var misc = document.getElementById("misc");
-    var links = document.getElementById("links");
-    var pict = document.getElementById("pictures");
-
-    name.innerHTML = headmates[index].name;
-    pronouns.innerHTML = headmates[index].pronouns;
-    role.innerHTML = headmates[index].role;
-    firstNoted.innerHTML = headmates[index].firstNoted;
-    gender.innerHTML = headmates[index].gender;
-    age.innerHTML = headmates[index].age;
-    quote.innerHTML = headmates[index].quote;
-    species.innerHTML = headmates[index].species;
-    origin.innerHTML = headmates[index].origin;
-    misc.innerHTML = headmates[index].misc;
-    links.innerHTML = headmates[index].links;
-    pict.innerHTML = headmates[index].pictures;
-};
-sethmCont(0);
+loadSiteData()
