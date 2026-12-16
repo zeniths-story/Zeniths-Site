@@ -26,27 +26,7 @@ async function loadSiteData(){
         hmPrn.innerHTML = headmate.pronouns;
         hmMisc.innerHTML = headmate.misc;
     }
-
     hmSpotlight(Math.floor(Math.random() * headmateList.length));
-
-
-    function addToList(index){
-        var list = document.getElementById("list");
-        var hminfo = headmateList[index];
-        var newDiv = document.createElement("div");
-        newDiv.innerHTML= `<p>${hminfo.nname}</p>`;
-
-        newDiv.addEventListener("click", function(){
-            sethmCont(index);
-            console.log("addingtest");
-        });
-        list.appendChild(newDiv);
-    };
-
-    for(let i=0; i < headmateList.length; i++){
-        addToList(i);
-    }
-
 
     function sethmCont(index){
    
@@ -68,14 +48,34 @@ async function loadSiteData(){
         role.innerHTML = headmateList[index].role;
         firstNoted.innerHTML = headmateList[index].firstNoted;
         gender.innerHTML = headmateList[index].gender;
+        console.log(headmateList[index].age);
         age.innerHTML = headmateList[index].age;
         quote.innerHTML = headmateList[index].quote;
         species.innerHTML = headmateList[index].species;
         origin.innerHTML = headmateList[index].origin;
         misc.innerHTML = headmateList[index].misc;
         links.innerHTML = headmateList[index].links;
+        console.log(headmateList[index].pictures);
         pict.innerHTML = headmateList[index].pictures;
     };
     sethmCont(0);
+
+     function addToList(index){
+        var list = document.getElementById("list");
+        var newDiv = document.createElement("div");
+        newDiv.innerHTML= `<p>${headmateList[index].nname}</p>`;
+
+        newDiv.addEventListener("click", function(){
+            sethmCont(index);
+        });
+        list.appendChild(newDiv);
+    };
+
+    for(let i=0; i < headmateList.length; i++){
+        if(!(headmateList[i].dormant)){
+            addToList(i);
+        }
+    }
+
 }
 loadSiteData()

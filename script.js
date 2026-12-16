@@ -43,6 +43,32 @@ function hmSpotlight(index){
 
 hmSpotlight(Math.floor(Math.random() * headmateList.length));
 
+const load2 = await fetch("projects.json");
+var proj = await load2.json();
+var projects = proj.projects;
+
+function putCurrent(){
+    for(i=0; i< projects.length; i++){
+        for (let p = 0; p < projects[i].projTags.length; p++) {
+           
+            if(projects[i].projTags[p] == "current"){
+                var scroll = document.getElementById("scroll");
+                var addProj = document.createElement("div");
+
+                addProj.classList.add("proj");
+                addProj.innerHTML = `
+                ${projects[i].thumbnail}
+                <p>${projects[i].projName}</p>`;
+
+                scroll.appendChild(addProj);
+            }
+        }
+    }
+}
+
+putCurrent();
+putCurrent();
+
 }
 loadSiteData()
 
@@ -77,25 +103,6 @@ function getOpen(element){
 getOpen(about);
 getOpen(blog);
 //getOpen(contact);
-
-function putCurrent(){
-    for(i=0; i< projects.length; i++){
-        if(projects[i].projtags.includes("current")){
-            var scroll = document.getElementById("scroll");
-            var addProj = document.createElement("div");
-
-            addProj.classList.add("proj");
-            addProj.innerHTML = `
-            ${projects[i].projpic}
-            <p>${projects[i].projname}</p>
-            `;
-            scroll.appendChild(addProj);
-        }
-    }
-}
-
-putCurrent();
-putCurrent();
 
 var blogPosts =[
     {

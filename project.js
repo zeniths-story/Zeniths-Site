@@ -2,8 +2,6 @@ async function loadSiteData(){
     const load = await fetch("test.json");
     var siteData = await load.json();
 
-    
-
     var adj = siteData.adj;
     var obsession = siteData.obsession
     function getText(){
@@ -100,9 +98,12 @@ function addTaggedProjs(){ // *works*
         var tagName = seltags[i].id;
 
         for(let i=0; i<projects.length; i++){
-            if(projects[i].projtags.includes(tagName)){
+            for (let t = 0; t < projects[i].projTags.length; t++) {
+                if(projects[i].projTags[t] == tagName){
                 addToShow(i);
 
+            }
+                
             }
         }
     }

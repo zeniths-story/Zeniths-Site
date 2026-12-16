@@ -229,6 +229,12 @@ animation: scroll 10s linear infinite;
 
 #headmates{
     max-height: 1100px;
+    display: flex;
+    width: 100%;
+    height: fit-content;
+
+    border: solid white 1px;
+    
 }
 
 #list{
@@ -237,6 +243,7 @@ animation: scroll 10s linear infinite;
     overflow: auto;
     scrollbar-gutter: stable;
     border-radius: 10px;
+    border: solid red 1px;
 }
 
 #list p{
@@ -246,6 +253,9 @@ animation: scroll 10s linear infinite;
 #HMcont{
    width: 600px;
    margin: 15px 15px 0px;
+   overflow: auto;
+   
+    border: solid orange 1px;
 }
 
 #baseInfo{
@@ -269,15 +279,21 @@ animation: scroll 10s linear infinite;
     display: flex;
     flex-direction: column;
     align-items: center;
+    justify-items: center;
     height: fit-content;
     max-height: 100%;
+    width: 90%;
     overflow: auto;
     scrollbar-gutter: stable;
+    
+    border: solid yellow 1px;
 }
 
 #pictures img{
-    width: 350px;
+    max-width: 70%;
     border-radius: 15px;
+    padding: 0px;
+    margin: 0px;
 }
 
 
@@ -314,6 +330,13 @@ animation: scroll 10s linear infinite;
 
 .tagsel{
     background-color: #375161;
+    color: #92b4c7;
+    cursor: pointer;
+    user-select: none;
+}
+
+.tagsel:hover{
+    background-color: #2b4352;
     color: #92b4c7;
     cursor: pointer;
     user-select: none;
