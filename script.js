@@ -1,5 +1,5 @@
 async function loadSiteData(){
-    const load = await fetch("test.json");
+    const load = await fetch("crew.json");
     var siteData = await load.json();
     
     var adj = siteData.adj;

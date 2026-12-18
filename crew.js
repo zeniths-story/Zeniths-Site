@@ -1,5 +1,5 @@
 async function loadSiteData(){
-    const load = await fetch("test.json");
+    const load = await fetch("crew.json");
     var siteData = await load.json();
     
     var adj = siteData.adj;
@@ -48,14 +48,12 @@ async function loadSiteData(){
         role.innerHTML = headmateList[index].role;
         firstNoted.innerHTML = headmateList[index].firstNoted;
         gender.innerHTML = headmateList[index].gender;
-        console.log(headmateList[index].age);
         age.innerHTML = headmateList[index].age;
         quote.innerHTML = headmateList[index].quote;
         species.innerHTML = headmateList[index].species;
         origin.innerHTML = headmateList[index].origin;
         misc.innerHTML = headmateList[index].misc;
         links.innerHTML = headmateList[index].links;
-        console.log(headmateList[index].pictures);
         pict.innerHTML = headmateList[index].pictures;
     };
     sethmCont(0);

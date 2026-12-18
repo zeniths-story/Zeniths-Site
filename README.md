@@ -8,11 +8,11 @@ Includes:
 >
 > List of Hobbies & Fandoms/Interests
 >
-> Where you can find us Online
+> Our stances on various topics
 >
 > Main wip projects on home page
 
-> # Meet The Headmates
+> # Meet The Crew
 > Short introductions to all our Headmates
 
 > # Projects
@@ -24,7 +24,7 @@ Includes:
 > # Tapestry
 > Where all our OG stories live
 >
-> Still a WIP (hidden while I'm working on getting base details filled in)
+> Still a WIP (don't expect a million details yet)
 
 And more to be added!! ^-^
 

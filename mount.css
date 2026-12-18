@@ -232,18 +232,15 @@ animation: scroll 10s linear infinite;
     display: flex;
     width: 100%;
     height: fit-content;
-
-    border: solid white 1px;
     
 }
 
 #list{
-    width: 120px;
-    height: 100%;
+    width: 140px;
+    height: 800px;
     overflow: auto;
     scrollbar-gutter: stable;
     border-radius: 10px;
-    border: solid red 1px;
 }
 
 #list p{
@@ -251,11 +248,10 @@ animation: scroll 10s linear infinite;
 }
 
 #HMcont{
-   width: 600px;
+   width: 480px;
    margin: 15px 15px 0px;
    overflow: auto;
-   
-    border: solid orange 1px;
+
 }
 
 #baseInfo{
@@ -275,18 +271,16 @@ animation: scroll 10s linear infinite;
 }
 
 #pictures{
-    text-align: center;
+    align-items: flex-end;
     display: flex;
     flex-direction: column;
-    align-items: center;
-    justify-items: center;
     height: fit-content;
     max-height: 100%;
-    width: 90%;
+    width: 400px;
     overflow: auto;
     scrollbar-gutter: stable;
-    
-    border: solid yellow 1px;
+    padding: 0px;
+    justify-self: flex-end;
 }
 
 #pictures img{
