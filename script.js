@@ -27,7 +27,6 @@ async function loadSiteData(){
 }
 getHMTot()
 
-
 function hmSpotlight(index){
     var hmName = document.getElementById("hmName");
     var hmPrn = document.getElementById("hmPrn");

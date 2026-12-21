@@ -8,7 +8,7 @@ body{
     
 }
 
-p {
+p, details {
     background-color: #92b4c7;
     padding: 10px;
     border-radius: 5px;
@@ -42,6 +42,10 @@ div{
 
 .title{
     font-size: 200%;
+}
+
+.subtitle{
+    font-size: 150%;
 }
 
 .yellow{
@@ -100,7 +104,7 @@ div{
     text-decoration: none;
 }
 
-#tapestryTab, #headmatesTab, #projectsTab, #AbtTab{
+#tapestryTab, #headmatesTab, #projectsTab, #AbtTab, #fullAbtTab{
     text-decoration: none;
 }
 
@@ -218,6 +222,27 @@ animation: scroll 10s linear infinite;
 
 
 
+
+
+
+/*About-us Stuff*/
+#leftabt{
+    margin: 5px;
+    height: fit-content;
+}
+#abt{
+    display: flex;
+    height: fit-content;
+}
+
+#abt p{
+    margin: 5px;
+    height: fit-content;
+}
+
+.question{
+    font-size: 125%;
+}
 
 
 
