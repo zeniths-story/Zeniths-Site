@@ -20,7 +20,7 @@ async function loadSiteData(){
         var hmPic = document.getElementById("hmPic");
         var headmate = headmateList[index];
     
-        hmPic.innerHTML = headmate.pictures;
+        hmPic.innerHTML = headmate.pictures[0];
         hmName.innerHTML = headmate.nname;
         hmPrn.innerHTML = headmate.pronouns;
         hmMisc.innerHTML = headmate.misc;
