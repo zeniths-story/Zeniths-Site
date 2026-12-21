@@ -40,6 +40,13 @@ function hmSpotlight(index){
     hmMisc.innerHTML = headmate.misc;
 }
 
-hmSpotlight(Math.floor(Math.random() * headmateList.length));
+function getRandHM(){
+    var randHM = Math.floor(Math.random() * headmateList.length);
+    while(randHM == 0 || !(headmateList[randHM].dormant == false)){
+        randHM = Math.floor(Math.random() * headmateList.length);
+    }
+    hmSpotlight(randHM);
+}
+getRandHM();
 }
 loadSiteData()
