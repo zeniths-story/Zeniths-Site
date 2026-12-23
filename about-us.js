@@ -15,7 +15,7 @@ async function loadSiteData(){
     var headmateList = siteData.headmates;
      
     function getHMTot(){
-        var HMTot = 0;
+        var HMTot = -1;
         for (let i = 0; i < headmateList.length; i++) {
             if (headmateList[i].dormant == false){
                 HMTot++
