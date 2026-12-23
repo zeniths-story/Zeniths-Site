@@ -115,14 +115,15 @@ div{
     user-select: none;
 }
 
-
 #tabs p, #tabs div {
     margin: 5px;
     padding: 5px;
     border-radius: 5px;
 }
 
-
+.server:hover{
+    color: #202350;
+}
 
 
 
